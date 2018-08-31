@@ -7,19 +7,20 @@
 ### 二、导出便携文档
 ![](images/wiki_1.png)
 ![](images/wiki_2.png)
-该文档为AxeSlide.zip
+
+文档名为AxeSlide.zip
 
 ### 三、拷贝关键文件
 打开AxeSlide.zip
 
 ![](images/wiki_3.png)
 
-拷贝work目录和content.json文件至asweb目录（拷贝前可先删除这两个文件）
+拷贝work目录和context.json文件至asweb目录（拷贝前可先删除这两个文件）
 ![](images/wiki_4.png)
 
 若在文档制作中加入特殊的字体，可一并拷贝font.json及resources/font目录，覆盖即可
 ![](images/wiki_5.png)
-![](images/wiki_6.png)
+![](images/wiki_66.png)
 
 ### 四、启动web服务器
 将asweb目录上传至web服务器，即可预览文档
